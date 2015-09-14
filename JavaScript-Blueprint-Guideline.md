@@ -46,6 +46,23 @@ npm WARN package.json my-project@0.1.0 No README data
 npm WARN package.json my-project@0.1.0 No license field.
 ```
 
+Adjustments:
+
+**package.json**
+
+```json
+{
+  "name": "my-project",
+  "version": "0.1.0",
+  "private": true
+  "devDependencies": {
+    "grunt": "~0.4.5"
+  }
+}
+```
+
+Wir wollen es nicht als npm Modul zur Verfügung stehen, also ist das ok so. :-)
+
 ## Directory Layout
 
 [Introduction to the Standard Directory Layout](Introduction to the Standard Directory Layout)
