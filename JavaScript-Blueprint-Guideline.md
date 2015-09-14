@@ -39,3 +39,5 @@ README.txt | Contains basic instructions on how to build the project.
 Fragestellung: `ordner` oder `ordner/`, `/ordner` oder sogar `/ordner/`?
 
 Referring to Git: Note that only file names starting with / will be relative to the directory .gitignore resides in. Everything else will match files in whatever subdirectory.
+
+Dateien unter Windows können nicht mit einem endenden Slash benannt werden, von daher ist der Slash am Ende ein sehr guter Indikator für einen Ordner. Da wir nicht wissen, in welchem Ornder sich der Leser unserer Anleitung befindet, verzichten wir auf den führenden Slash. Unser Pattern ist also: `ordner/`.
