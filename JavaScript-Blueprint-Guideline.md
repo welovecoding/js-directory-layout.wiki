@@ -31,3 +31,5 @@ web/ | Contains the static content of the resulting WAR file.
 setup/ | Contains files that are relevant to the environment for a project or application. This directory may contain database SQL files, ant files containing shared ant tasks, or any other files that are used to configure a container for a project or application.
 web/WEB-INF/ | Contains the web.xml deployment descriptor and static configuration files such as faces-config.xml. May also include vendor-specific runtime deployment descriptors, such as sun-web.xml. Generally, this directory contains files that are copied rather than changed during a build. Dynamic configuration files should be placed in the conf/ directory.
 test/ | The top-level test/ directory contains project-wide tests. Each individual component or module should also include a unit test, which should be placed in the src/test directory for each component or module.
+
+Fragestellung: `ordner` oder `ordner/`?
