@@ -16,7 +16,7 @@ Latest stable release: [Grunt](https://github.com/gruntjs/grunt)
   "name": "my-project",
   "version": "0.1.0",
   "devDependencies": {
-    "grunt": "~0.4.5"
+    "grunt": "~0.4.0"
   }
 }
 ```
@@ -35,7 +35,8 @@ module.exports = function (grunt) {
 
 #### First run
 
-1. `npm install`
+1. `npm install` (`npm install verbose`, `npm install --loglevel info`)
+1. (`npm list`)
 1. `grunt default`
 1. `grunt`
 
@@ -62,6 +63,12 @@ Adjustments:
 ```
 
 Wir wollen es nicht als npm Modul zur Verfügung stehen, also ist das ok so. :-)
+
+### Webserver & Watcher Task
+
+#### Connect
+
+Connect is an extensible HTTP server framework for node made by Sencha Labs.
 
 ## Directory Layout
 
