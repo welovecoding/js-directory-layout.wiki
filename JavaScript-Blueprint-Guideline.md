@@ -132,7 +132,7 @@ Connect is an extensible HTTP server framework for node made by Sencha Labs.
 
 **Gruntfile.js**
 
-```json
+```javascript
 module.exports = function (grunt) {
   grunt.initConfig({
     pkg: grunt.file.readJSON('package.json'),
