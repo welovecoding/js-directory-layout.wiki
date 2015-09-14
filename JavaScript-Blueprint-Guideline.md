@@ -66,4 +66,28 @@ Latest stable release: [Grunt](https://github.com/gruntjs/grunt)
   }
 }
 ```
+
 Die Tilde erlaubt Patch-Level-Changes.
+
+#### Gruntfile.js
+
+```javascript
+module.exports = function (grunt) {
+  grunt.registerTask('default', function () {
+    grunt.log.writeln('Hello from Grunt!');
+  });
+};
+```
+
+#### First run
+
+1. `npm install`
+1. `grunt default`
+1. `grunt`
+
+```
+npm WARN package.json my-project@0.1.0 No description
+npm WARN package.json my-project@0.1.0 No repository field.
+npm WARN package.json my-project@0.1.0 No README data
+npm WARN package.json my-project@0.1.0 No license field.
+```
