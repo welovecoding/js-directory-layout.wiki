@@ -54,7 +54,7 @@ Adjustments:
 {
   "name": "my-project",
   "version": "0.1.0",
-  "private": true
+  "private": true,
   "devDependencies": {
     "grunt": "~0.4.5"
   }
