@@ -64,12 +64,6 @@ Adjustments:
 
 Wir wollen es nicht als npm Modul zur Verfügung stehen, also ist das ok so. :-)
 
-### Webserver & Watcher Task
-
-#### Connect
-
-Connect is an extensible HTTP server framework for node made by Sencha Labs.
-
 ## Directory Layout
 
 [Introduction to the Standard Directory Layout](Introduction to the Standard Directory Layout)
@@ -115,3 +109,52 @@ Fragestellung: `ordner` oder `ordner/`, `/ordner` oder sogar `/ordner/`?
 Referring to Git: Note that only file names starting with / will be relative to the directory .gitignore resides in. Everything else will match files in whatever subdirectory.
 
 Dateien unter Windows können nicht mit einem endenden Slash benannt werden, von daher ist der Slash am Ende ein sehr guter Indikator für einen Ordner. Da wir nicht wissen, in welchem Ornder sich der Leser unserer Anleitung befindet, verzichten wir auf den führenden Slash. Unser Pattern ist also: `ordner/`.
+
+## Webserver & Watcher Task
+
+### Connect
+
+Connect is an extensible HTTP server framework for node made by Sencha Labs.
+
+**package.json**
+
+```json
+{
+  "name": "my-project",
+  "version": "0.1.0",
+  "private": true,
+  "devDependencies": {
+    "grunt": "~0.4",
+    "grunt-contrib-connect": "~0.11"
+  }
+}
+```
+
+**Gruntfile.js**
+
+```json
+module.exports = function (grunt) {
+  grunt.initConfig({
+    pkg: grunt.file.readJSON('package.json'),
+    connect: {
+      server: {
+        options: {
+          base: 'src/main',
+          hostname: '*',
+          open: true,
+          port: 8000,
+          onCreateServer: function (server, connect, options) {
+            grunt.log.writeln('Starting server on port: ' + options.port);
+          }
+        }
+      }
+    }
+  });
+
+  grunt.loadNpmTasks('grunt-contrib-connect');
+
+  grunt.registerTask('default', function () {
+    grunt.task.run('connect:server:keepalive');
+  });
+};
+```
