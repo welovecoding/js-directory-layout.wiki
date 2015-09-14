@@ -37,3 +37,5 @@ LICENSE.txt | The license for the project.
 README.txt | Contains basic instructions on how to build the project.
 
 Fragestellung: `ordner` oder `ordner/`, `/ordner` oder sogar `/ordner/`?
+
+Referring to Git: Note that only file names starting with / will be relative to the directory .gitignore resides in. Everything else will match files in whatever subdirectory.
