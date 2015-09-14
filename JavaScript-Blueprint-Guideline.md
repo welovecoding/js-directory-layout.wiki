@@ -44,8 +44,15 @@ Referring to Git: Note that only file names starting with / will be relative to 
 
 Dateien unter Windows können nicht mit einem endenden Slash benannt werden, von daher ist der Slash am Ende ein sehr guter Indikator für einen Ordner. Da wir nicht wissen, in welchem Ornder sich der Leser unserer Anleitung befindet, verzichten wir auf den führenden Slash. Unser Pattern ist also: `ordner/`.
 
-## Grunt setup
+## Grunt
+
+### Setup
 
 A typical setup will involve adding two files to your project `package.json` and the `Gruntfile.js`.
 
 Latest stable release: [Grunt](https://github.com/gruntjs/grunt)
+
+#### package.json
+- Contains project name
+- Contains dev dependencies (at least Grunt)
+- Contains version (MAJOR.MINOR.PATCH, [Semantic Versioning 2.0.0](http://semver.org/)) - Semver is the semantic versioner for npm, Grunt recommends to start at 0.1.0
