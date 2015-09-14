@@ -172,7 +172,7 @@ module.exports = {
       open: true,
       port: 8000,
       onCreateServer: function (server, connect, options) {
-        grunt.log.writeln('Starting server on port: ' + options.port);
+        console.log('Starting server on port: ' + options.port);
       }
     }
   }
@@ -183,6 +183,8 @@ module.exports = {
 
 ```javascript
 module.exports = function (grunt) {
+  require('load-grunt-tasks')(grunt);
+  
   grunt.initConfig({
     pkg: grunt.file.readJSON('package.json'),
     connect: require('./conf/grunt/connect.js')
