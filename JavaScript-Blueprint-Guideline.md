@@ -16,7 +16,7 @@ Latest stable release: [Grunt](https://github.com/gruntjs/grunt)
   "name": "my-project",
   "version": "0.1.0",
   "devDependencies": {
-    "grunt": "~0.4.0"
+    "grunt": "~0.4"
   }
 }
 ```
