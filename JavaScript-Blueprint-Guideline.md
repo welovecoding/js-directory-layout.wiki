@@ -158,3 +158,18 @@ module.exports = function (grunt) {
   });
 };
 ```
+
+**Improvement 1**
+
+```javascript
+grunt.registerTask('default', 'connect:server:keepalive');
+```
+
+Lea Verou quote!
+
+```javascript
+grunt.registerTask('default', ['connect:server:keepalive']);
+```
+
+**Improvement 2**
+
