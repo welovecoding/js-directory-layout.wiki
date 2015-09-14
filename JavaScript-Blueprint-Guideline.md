@@ -159,7 +159,44 @@ module.exports = function (grunt) {
 };
 ```
 
-**Improvement 1**
+**Improvement: Konfiguration auslagern**
+
+**conf/grunt/connect.js**
+
+```javascript
+module.exports = {
+  server: {
+    options: {
+      base: 'src/main',
+      hostname: '*',
+      open: true,
+      port: 8000,
+      onCreateServer: function (server, connect, options) {
+        grunt.log.writeln('Starting server on port: ' + options.port);
+      }
+    }
+  }
+};
+```
+
+**Gruntfile.js**
+
+```javascript
+module.exports = function (grunt) {
+  grunt.initConfig({
+    pkg: grunt.file.readJSON('package.json'),
+    connect: require('./conf/grunt/connect.js')
+  });
+
+  grunt.loadNpmTasks('grunt-contrib-connect');
+
+  grunt.registerTask('default', function () {
+    grunt.task.run('connect:server:keepalive');
+  });
+};
+```
+
+**Improvement**
 
 ```javascript
 grunt.registerTask('default', 'connect:server:keepalive');
