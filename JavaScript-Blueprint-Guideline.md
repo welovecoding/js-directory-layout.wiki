@@ -56,3 +56,14 @@ Latest stable release: [Grunt](https://github.com/gruntjs/grunt)
 - Contains project name
 - Contains dev dependencies (at least Grunt)
 - Contains version (MAJOR.MINOR.PATCH, [Semantic Versioning 2.0.0](http://semver.org/)) - Semver is the semantic versioner for npm, Grunt recommends to start at 0.1.0
+
+```json
+{
+  "name": "my-project",
+  "version": "0.1.0",
+  "devDependencies": {
+    "grunt": "~0.4.5"
+  }
+}
+```
+Die Tilde erlaubt Patch-Level-Changes.
