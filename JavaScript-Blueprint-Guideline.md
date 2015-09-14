@@ -47,3 +47,5 @@ Dateien unter Windows können nicht mit einem endenden Slash benannt werden, von
 ## Grunt setup
 
 A typical setup will involve adding two files to your project `package.json` and the `Gruntfile.js`.
+
+Latest stable release: [Grunt](https://github.com/gruntjs/grunt)
