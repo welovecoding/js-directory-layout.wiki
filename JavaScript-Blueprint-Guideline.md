@@ -36,4 +36,4 @@ build.xml | Contains top-level build tasks. Usually, this file calls the build.x
 LICENSE.txt | The license for the project.
 README.txt | Contains basic instructions on how to build the project.
 
-Fragestellung: `ordner` oder `ordner/`?
+Fragestellung: `ordner` oder `ordner/`, `/ordner` oder sogar `/ordner/`?
