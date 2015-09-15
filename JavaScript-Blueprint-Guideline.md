@@ -219,3 +219,4 @@ Improvements:
 - 1. Use variables
 - 1. But register tasks into /tasks directory
 - 1. Use strings instead of `grunt.task.run`
+- 1. Tell more about `initConfig` and `pkg`
