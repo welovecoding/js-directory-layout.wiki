@@ -235,3 +235,18 @@ Outline:
 More:
 - https://quickleft.com/blog/grunt-js-tips-tricks/
 - http://www.html5rocks.com/en/tutorials/tooling/supercharging-your-gruntfile/
+
+Note:
+Wenn `grunt-contrib-connect` zusammen mit `grunt-contrib-watch` genutzt wird, muss aus:
+
+```
+grunt.registerTask('default', 'connect:server:keepalive');
+```
+
+das hier werden:
+
+```
+grunt.registerTask('default', ['connect:server', 'watch']);
+```
+
+**Grund:** `connect:keepalive` blockt den Prozess, so dass `watch` erst gar nicht anfängt zu arbeiten. `watch` kann aber auch am Leben halten, weshalb man die Am-Leben-Halten-Funktion bei `connect` abschalten und bei `watch` anschalten kann.
