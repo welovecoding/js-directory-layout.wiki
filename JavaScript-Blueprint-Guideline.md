@@ -220,3 +220,10 @@ Improvements:
 - 1. But register tasks into /tasks directory
 - 1. Use strings instead of `grunt.task.run`
 - 1. Tell more about `initConfig` and `pkg`
+
+Outline:
+- 1. Connect server
+- 1. Open task
+- 1. Watcher task
+- 1. CoffeeScript
+- 1. Grunt written in CoffeeScript
