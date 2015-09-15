@@ -213,3 +213,9 @@ grunt.registerTask('default', ['connect:server:keepalive']);
 **Improvement 2**
 
 - [/tasks directory](http://www.thomasboyt.com/2013/09/01/maintainable-grunt.html)
+
+Improvements:
+1. Load Grunt tasks directly
+1. Use variables
+1. But register tasks into /tasks directory
+1. Use strings instead of `grunt.task.run`
