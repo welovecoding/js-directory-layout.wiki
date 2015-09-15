@@ -250,3 +250,5 @@ grunt.registerTask('default', ['connect:server', 'watch']);
 ```
 
 **Grund:** `connect:keepalive` blockt den Prozess, so dass `watch` erst gar nicht anfängt zu arbeiten. `watch` kann aber auch am Leben halten, weshalb man die Am-Leben-Halten-Funktion bei `connect` abschalten und bei `watch` anschalten kann.
+
+- https://www.jetbrains.com/webstorm/help/transpiling-coffeescript-to-javascript.html
