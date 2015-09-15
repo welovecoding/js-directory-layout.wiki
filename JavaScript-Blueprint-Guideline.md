@@ -225,5 +225,10 @@ Outline:
 - 1. Connect server
 - 1. Open task
 - 1. Watcher task
+- 1. Newer task
 - 1. CoffeeScript
 - 1. Grunt written in CoffeeScript
+
+More:
+- https://quickleft.com/blog/grunt-js-tips-tricks/
+- http://www.html5rocks.com/en/tutorials/tooling/supercharging-your-gruntfile/
