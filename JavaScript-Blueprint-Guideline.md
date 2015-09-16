@@ -218,19 +218,19 @@ grunt.registerTask('default', ['connect:server:keepalive']);
 - [/tasks directory](http://www.thomasboyt.com/2013/09/01/maintainable-grunt.html)
 
 Improvements:
-- 1. Load Grunt tasks directly (`load-grunt-tasks`)
-- 1. Use variables
-- 1. But register tasks into /tasks directory
-- 1. Use strings instead of `grunt.task.run`
-- 1. Tell more about `initConfig` and `pkg`
+1. Load Grunt tasks directly (`load-grunt-tasks`)
+1. Use variables
+1. But register tasks into /tasks directory
+1. Use strings instead of `grunt.task.run`
+1. Tell more about `initConfig` and `pkg`
 
 Outline:
-- 1. Connect server
-- 1. Open task
-- 1. Watcher task
-- 1. Newer task
-- 1. CoffeeScript
-- 1. Grunt written in CoffeeScript
+1. Connect server
+1. Open task
+1. Watcher task
+1. Newer task
+1. CoffeeScript
+1. Grunt written in CoffeeScript
 
 More:
 - https://quickleft.com/blog/grunt-js-tips-tricks/
