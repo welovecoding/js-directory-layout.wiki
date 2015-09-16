@@ -38,10 +38,10 @@ module.exports = function (grunt) {
 
 #### First run
 
-1. `npm install` (`npm install verbose`, `npm install --loglevel info`)
-1. (`npm list`)
-1. `grunt default`
-1. `grunt`
+- `npm install` (`npm install verbose`, `npm install --loglevel info`)
+- (`npm list`)
+- `grunt default`
+- `grunt`
 
 ```
 npm WARN package.json my-project@0.1.0 No description
@@ -218,19 +218,19 @@ grunt.registerTask('default', ['connect:server:keepalive']);
 - [/tasks directory](http://www.thomasboyt.com/2013/09/01/maintainable-grunt.html)
 
 Improvements:
-1. Load Grunt tasks directly (`load-grunt-tasks`)
-1. Use variables
-1. But register tasks into /tasks directory
-1. Use strings instead of `grunt.task.run`
-1. Tell more about `initConfig` and `pkg`
+- Load Grunt tasks directly (`load-grunt-tasks`)
+- Use variables
+- But register tasks into /tasks directory
+- Use strings instead of `grunt.task.run`
+- Tell more about `initConfig` and `pkg`
 
 Outline:
-1. Connect server
-1. Open task
-1. Watcher task
-1. Newer task
-1. CoffeeScript
-1. Grunt written in CoffeeScript
+- Connect server
+- Open task
+- Watcher task
+- Newer task
+- CoffeeScript
+- Grunt written in CoffeeScript
 
 More:
 - https://quickleft.com/blog/grunt-js-tips-tricks/
