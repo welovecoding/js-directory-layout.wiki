@@ -259,3 +259,5 @@ npm install -g coffee-script
 Module: C:\Program Files\nodejs\node_modules\coffee-script
 Executable: C:\Program Files\nodejs\coffee.cmd
 ```
+
+- http://www.sitepoint.com/watch-getting-started-with-grunt/
