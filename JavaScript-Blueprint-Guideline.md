@@ -261,3 +261,7 @@ Executable: C:\Program Files\nodejs\coffee.cmd
 ```
 
 - http://www.sitepoint.com/watch-getting-started-with-grunt/
+
+## Bower
+
+- http://culttt.com/2013/11/25/getting-started-bower/
